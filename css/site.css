@@ -116,6 +116,10 @@ h3{font-size:20px;line-height:1.25;margin:0 0 8px}
 .sh-vframe p{color:var(--mute);margin:0}
 @media(max-width:900px){.sh-video{grid-template-columns:minmax(0,1fr);gap:32px}.sh-vframe{max-width:280px}}
 
+.sh-social{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.sh-social a{display:inline-block;min-height:44px;padding:11px 18px;border:1px solid var(--green);border-radius:999px;color:var(--green);text-decoration:none;font-weight:700}
+.sh-social a:hover{background:var(--green);color:#0d1a11}
+
 /* pricing */
 .sh-plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
 .sh-plan{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
@@ -150,7 +154,8 @@ h3{font-size:20px;line-height:1.25;margin:0 0 8px}
 
 /* footer */
 .sh-foot{background:#0b0c0b;border-top:1px solid var(--line);padding:48px 0 36px;font-size:15px;color:var(--mute)}
-.sh-footgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
+.sh-footgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+@media(max-width:900px){.sh-footgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sh-foot h3{font-size:15px;color:var(--ink);margin:0 0 12px}
 .sh-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .sh-foot a{text-decoration:none}.sh-foot a:hover{color:var(--ink);text-decoration:underline}
